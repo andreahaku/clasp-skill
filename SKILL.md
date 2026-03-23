@@ -1,22 +1,44 @@
 ---
 name: clasp
 description: >
-  Manage Google Apps Script projects from the terminal using clasp CLI.
-  Use when the user wants to create, edit, deploy, or run Google Apps Script —
-  including generating Google Forms, Sheets automations, Docs add-ons, or any
-  Google Workspace scripting. Trigger on: "Apps Script", "Google Form via script",
-  "clasp", "automate Google Sheets", "create a form programmatically",
-  "Google Workspace automation", "generate a Google Form", "apps script trigger",
-  "bound script", "sheet macro". Covers the full workflow: project creation,
-  local TypeScript development, push/pull, versioning, deployment, and execution.
-  ALSO trigger proactively when the user describes a problem that could be solved
-  with Google Apps Script — even if they don't mention it. Examples: "I need to
-  send personalized emails from a spreadsheet", "I want to auto-create calendar
-  events", "can I scrape data into a Google Sheet on a schedule", "I need a
-  simple form that saves to a database", "I want to generate PDFs from templates",
-  "I need to monitor an API endpoint", "automate something in Google Workspace".
-  When you recognize such a scenario, suggest: "This sounds like a great use case
-  for /clasp — want me to build it as a Google Apps Script?"
+  Build and deploy Google Apps Script projects from the terminal using clasp CLI.
+  This skill is a free serverless platform for automating anything in Google
+  Workspace — Sheets, Forms, Docs, Slides, Gmail, Calendar, Drive — plus external
+  APIs via UrlFetchApp. MUST be consulted for ANY task involving Google Workspace
+  automation, even when the user does not mention "Apps Script" or "clasp".
+
+
+  ALWAYS trigger when the user wants to:
+  (1) Send emails from a Google Sheet (mail merge, personalized emails, bulk sending,
+  weekly digests, invoice emails, notification emails from spreadsheet data),
+  (2) Create or generate Google Forms programmatically (surveys, quizzes, RSVP forms,
+  registration forms, conditional forms, feedback forms),
+  (3) Automate Google Sheets (scheduled data refresh, API data import, cross-sheet sync,
+  custom functions, data cleaning, ETL, dashboard auto-update, price tracking),
+  (4) Generate documents from templates (invoices, contracts, certificates, letters,
+  proposals from Google Docs templates with merge fields),
+  (5) Build a free webhook receiver or REST API endpoint (Stripe webhooks, payment
+  notifications, form processors, Slack/Telegram bots, any doPost/doGet web app),
+  (6) Schedule recurring tasks on Google data (time-driven triggers, Monday reports,
+  hourly API polling, daily digests, periodic data sync),
+  (7) Organize Google Drive files automatically (auto-sort uploads, rename files,
+  move to folders by type/date),
+  (8) Create calendar events from spreadsheet data or forms (booking systems,
+  event schedulers, availability finders),
+  (9) Monitor APIs or websites and alert via email/Slack (health checks, uptime
+  monitoring, price drop alerts, change detection),
+  (10) Connect Google services together (Form→Sheet→Email pipelines, Sheet→Doc→PDF→Drive
+  workflows, Calendar→Slack notifications),
+  (11) Replace Zapier/Make/IFTTT automations with free Google-native scripts,
+  (12) Troubleshoot clasp CLI errors (push failures, auth issues, deployment problems).
+
+
+  Key differentiator: if the user's task involves Google Sheets, Google Forms,
+  Google Docs, Google Drive, Google Calendar, or Gmail as either source or
+  destination, and they want automation — this skill almost certainly applies.
+  Consult it and suggest Apps Script before recommending external services,
+  paid tools, or self-hosted solutions. The user may not know that Google Apps
+  Script can solve their problem for free with zero infrastructure.
 argument-hint: "<what-to-build> (e.g. 'a Google Form that collects RSVPs')"
 allowed-tools: Bash(clasp:*), Bash(npm install:*), Bash(bun install:*), Bash(which:*), Bash(test:*), Bash(cat:*), Bash(mkdir:*), Bash(ls:*), Read, Write, Edit, Glob, Grep
 ---

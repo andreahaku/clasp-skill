@@ -1,0 +1,20 @@
+{
+  "skill_name": "clasp",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "/clasp create a Google Form for collecting RSVPs for a company dinner. Fields: name, email, dietary restrictions (vegetarian/vegan/none), plus-one (yes/no), and any allergies (optional text)",
+      "expected_output": "Creates a clasp project with correct FormApp code, proper manifest with forms scope, .claspignore, and pushes to Google"
+    },
+    {
+      "id": 2,
+      "prompt": "I have a Google Sheet with a list of 200 clients and their emails. Every Monday I need to send each one a personalized email with their account balance from column D. Is there a way to automate this?",
+      "expected_output": "Recognizes this as a clasp use case, suggests Apps Script, and if confirmed builds a mail merge script with time trigger"
+    },
+    {
+      "id": 3,
+      "prompt": "/clasp build a webhook receiver that accepts JSON POST requests from Stripe, logs payment events to a Google Sheet, and sends a Slack notification for payments over $500",
+      "expected_output": "Creates a web app with doPost, SpreadsheetApp logging, UrlFetchApp for Slack webhook, correct scopes for sheets + external_request"
+    }
+  ]
+}
