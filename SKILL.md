@@ -1,4 +1,5 @@
 ---
+disable-model-invocation: true
 name: clasp
 description: >
   Google Apps Script via clasp CLI — free serverless platform for Google Workspace
